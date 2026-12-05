@@ -64,7 +64,7 @@ ram.runtime = "50M"
     api.show_tile = false
     
     [resources.apt]
-    packages = "php8.4-curl, php8.4-zip, php8.4-mbstring, php8.4-dom"
+    packages = "php8.5-curl, php8.5-zip, php8.5-mbstring, php8.5-dom"
 
     [resources.composer]
-    version = "2.10.3"
+    version = "2.11.3"
