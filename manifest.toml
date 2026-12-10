@@ -7,7 +7,7 @@ name = "FileRise"
 description.en = "Web file manager"
 description.fr = "Gestionnaire de fichiers Web"
 
-version = "3.48.0~ynh1"
+version = "3.49.0~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -42,8 +42,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/error311/FileRise/archive/refs/tags/v3.48.0.tar.gz"
-    sha256 = "381586d748f286c183f49157d2d3659e93b1bed3da636c743a8a7d4a52ca6bf0"
+    url = "https://github.com/error311/FileRise/archive/refs/tags/v3.49.0.tar.gz"
+    sha256 = "6061f7d59b8620ac4532525deded723a7c370631d75135178385a258078baeda"
 
     autoupdate.strategy = "latest_github_tag"
 
